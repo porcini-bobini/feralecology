@@ -1,5 +1,5 @@
 const aboutText1 = `Feral Ecology is where humans, nature, and food meet.  Through foraging, fermentation, and community building, we aim to build a direct relationship with the land, celebrate diverse traditions, and cultivate wholeness for a more resilient future.`;
-const aboutText2 = `We offer natural wines/ciders/meads, as well as revolving seasonal events -- community urban fruit harvests, workshops, guided forays, guerilla fruit tree planting, retreats, and more.`;
+const aboutText2 = `We offer natural wines/ciders/meads, as well as revolving seasonal events -- community urban fruit harvests, workshops, guided forays, feasts, and more.`;
 
 const aboutText3 = `The gift: feral fruit! Wild mushrooms! Acorns! Seaweed, clams and mussels! Invasive wild boar!`;
 const aboutText4 = `The salvation: your smile and the unfolding mystery
@@ -170,7 +170,7 @@ document.addEventListener("DOMContentLoaded", () => {
             >
               >>> PREORDER WINES HERE <<<
             </a>`;
-  aboutTextElement.innerHTML = `<p>${aboutText1}</p><br /><p>${aboutText2}</p> <p>${preorderTextElement}</p><br /><p>${aboutText3}</p><br /><p>${aboutText4}</p><br /><p>${aboutText5}</p><br /><p><a href="https://www.berkeleyside.org/2025/07/11/feral-ecology-fruit-wine-loquat-harvest-foraging" target="_blank" class="news-link">Read our recent article in Berkeleyside here</a></p>`;
+  aboutTextElement.innerHTML = `<p>${aboutText1}</p><br /><p>${aboutText2}</p><br /><p>${aboutText3}</p><br /><p>${aboutText4}</p><br /><p>${aboutText5}</p><br /><p><a href="https://www.berkeleyside.org/2025/07/11/feral-ecology-fruit-wine-loquat-harvest-foraging" target="_blank" class="news-link">Read our recent article in Berkeleyside here</a></p>`;
 
   initializeIntersectionObserver();
   populateEvents();
